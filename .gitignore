@@ -1,0 +1,79 @@
+### Build ###
+target/
+build/
+out/
+
+# Exclude target/build in src (already compiled)
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Maven ###
+.mvn/
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+# Avoid committing local repo or downloaded dependencies
+.m2/
+
+### Eclipse / STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Logs ###
+*.log
+logs/
+*.error
+*.trace
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Temporary Files ###
+*.tmp
+*.temp
+*.swp
+*.bak
+
+### Spring Boot ###
+# Embedded server files
+*.war
+*.jar
+*.zip
+
+### Test ###
+# JUnit test reports
+test-output/
+surefire-reports/
+failsafe-reports/
+
+### Local Environment ###
+.env
+*.local
+*.properties.local
+
+### Generated Files ###
+# Lombok or annotation processor output
+generated/
