@@ -33,8 +33,10 @@ public class Product {
 
     private Integer stockQuantity;
 
+    @NotNull
     private String Category;
 
+    @NotNull
     private String imageURL;
 
     private boolean active = true;

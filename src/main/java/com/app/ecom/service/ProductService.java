@@ -41,6 +41,7 @@ public class ProductService {
             product.setPrice(productReq.getPrice());
             product.setDiscountedPrice(productReq.getDiscountedPrice());
             product.setStockQuantity(productReq.getStockQuantity());
+            product.setCategory(productReq.getCategory());
 
             productRepository.save(product);
             return true;
